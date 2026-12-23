@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>Lineup: support</title>
+<style>
+  :root { color-scheme: light dark; --bg: #fbfcfd; --text: #17202b; --muted: #566375; --line: #dde3ea; --panel: #f1f4f7; --accent: #0a7469; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #080b10; --text: #e9eef5; --muted: #94a1b3; --line: #232c38; --panel: #11161e; --accent: #7be3d6; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main, footer { max-width: 42rem; margin: 0 auto; padding: 0 1.25rem; }
+  main { padding-top: 3rem; }
+  h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 .5rem; }
+  h2 { font-size: 1.3rem; line-height: 1.3; margin: 2.75rem 0 .5rem; }
+  h3 { font-size: 1.05rem; line-height: 1.4; margin: 1.75rem 0 .25rem; }
+  p, ul { margin: .75rem 0; }
+  h3 + p { margin-top: .25rem; }
+  ul { padding-left: 1.25rem; }
+  li { margin: .5rem 0; }
+  a { color: var(--accent); }
+  mark { background: #ffe08a; color: #2b1c00; padding: 0 .25em; border-radius: 4px; }
+  pre { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 1rem; overflow-x: auto; font: 14px/1.5 ui-monospace, Menlo, monospace; }
+  .contact { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: .25rem 1.25rem; margin: 1.75rem 0; }
+  footer { color: var(--muted); border-top: 1px solid var(--line); margin-top: 3rem; padding-top: 1.25rem; padding-bottom: 3rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Lineup: support</h1>
+  <p>Lineup plays live webcams on your iPhone, iPad, Mac and Apple TV, and lets you go back to what you just missed.</p>
+
+  <div class="contact">
+    <p><strong>Need help, or found a problem?</strong> <a href="https://github.com/lineup-cams/lineup-cams.github.io/issues">Ask on GitHub</a>. Say what you were doing, what happened, and which device and iOS or tvOS version you have. Everyone can read what is written there, so leave out passwords and anything private.</p>
+  </div>
+
+  <h2>Adding cams</h2>
+
+  <h3>Why is Lineup empty?</h3>
+  <p>Lineup comes without any cams. You add the ones you want to watch. Only add cams you have the right to watch, and only record those whose owner allows it.</p>
+
+  <h3>How do I add cams?</h3>
+  <p>On iPhone, iPad and Mac, choose “Add your cams”, or “Cams” and then “Add cams…”. You can:</p>
+  <ul>
+    <li><strong>Open a list:</strong> a file with your cams (.m3u8, .m3u, .json or plain text).</li>
+    <li><strong>Load a list from a link,</strong> so that Lineup can read it again when it changes.</li>
+    <li><strong>Paste a list.</strong></li>
+    <li><strong>Add a cam from a website:</strong> open the site in Lineup, sign in there if you need to, play the cam and tap Done.</li>
+    <li><strong>Add one cam by its address,</strong> if you know the address of its stream.</li>
+  </ul>
+
+  <h3>What does a list look like?</h3>
+  <p>The simplest one has a cam per line, with its name and the address of its stream:</p>
+<pre>My town - North beach, https://example.com/north/playlist.m3u8
+My town - Harbour, https://example.com/harbour/playlist.m3u8</pre>
+  <p>The streams have to be live HLS streams. Their addresses usually end in .m3u8.</p>
+
+  <h3>Why can't I add a cam from a website?</h3>
+  <p>Some sites only play their cams on their own pages, and some streams are encrypted. Lineup does not add those. It also refuses recorded films. If it says that no cam played, go back to the site, let the cam play for a few seconds, then tap Done.</p>
+
+  <h3>How do I rename a cam or take it off?</h3>
+  <p>Open Cams and choose “On my wall”. The pencil changes a cam's name or address. Tap a cam to take it off; Lineup may ask for a second tap. “Save as a list…” saves your wall as a file you can keep or share. Cams from websites are left out of it if their address was made out to you.</p>
+
+  <h2>Watching</h2>
+
+  <h3>A cam doesn't play</h3>
+  <p>Check first that it plays on its own site: cams are often down for a while. If it does, the address of its stream may have changed. For a cam from a link, open Cams, choose the list and tap “Read it again”. For any other, correct its address with the pencil, or add it again.</p>
+
+  <h3>Lineup says that a cam's address has run out</h3>
+  <p>Some websites give out the address of a stream for a limited time, often an hour. Tap the button to open the site, play the cam there and tap Done. The cam then goes on in Lineup, and so does a recording that was running, without the time in between. On Apple TV, such a cam plays only until its address runs out.</p>
+
+  <h3>How far back can I go?</h3>
+  <p>Through what Lineup has kept since you opened the cam, up to 3 hours. On iPhone, iPad and Mac you can choose between 1 and 24 hours in Settings, as long as there is room. On Apple TV, what was kept is deleted when you leave the cam.</p>
+  <p>Some sites keep past days for people with an account there. If yours includes them and Lineup supports the site, tap “Live” in the player to choose a day. On Apple TV, they are under “Rewinds”, once you have watched the cam on your iPhone or iPad.</p>
+
+  <h2>Recordings and clips (iPhone, iPad and Mac)</h2>
+
+  <h3>How do I record a cam?</h3>
+  <p>Tap Record, on the cam's card or in the player. On iPhone and iPad the recording stops after three hours, or when you stop it. On a Mac it runs until you stop it or quit Lineup. You find it in the Library, where it stays until you delete it.</p>
+
+  <h3>Why did my recording stop when I left Lineup or locked the screen?</h3>
+  <p>Recording in the background needs iOS or iPadOS 26 or later. On earlier versions, keep Lineup open. On a long recording, the system may ask whether to continue: tap Continue. It can still end a recording by itself. What was recorded until then is kept.</p>
+  <p>On a Mac, a recording goes on while Lineup is open, also with its window minimised.</p>
+
+  <h3>How do I save a clip?</h3>
+  <p>Go to the moment you want and tap Clip. Set the start and the end, then tap “Save clip”. A clip can be up to 30 minutes long. From the Library you can share it or save it to Photos. On iPhone and iPad, clips are also in the Files app, in Lineup's folder.</p>
+
+  <h2>Apple TV</h2>
+
+  <h3>My cams don't show up on my Apple TV</h3>
+  <p>Both devices need the same Apple Account, with iCloud turned on. Open Lineup on your iPhone or iPad once, then on the Apple TV, and give it a few minutes. You can also add cams on the Apple TV itself: go to Cams, then “Add a list…” or “Add one cam…”. Their addresses have to start with https, unless the cam is on your own network.</p>
+
+  <h3>I can't take a cam off on the Apple TV</h3>
+  <p>Cams that come from your iPhone or iPad are taken off there. The Apple TV follows.</p>
+
+  <h3>Can I record on the Apple TV?</h3>
+  <p>No. An Apple TV gives apps no lasting storage for video.</p>
+
+  <h2>Mac</h2>
+
+  <h3>How do my cams get to my Mac?</h3>
+  <p>Through your iCloud, like on Apple TV: the Mac needs the same Apple Account as your iPhone or iPad. Cams you add or take off on the iPhone or iPad change on the Mac too. What you change on the Mac stays on the Mac.</p>
+
+  <h2>Storage and new devices</h2>
+
+  <h3>Lineup takes up too much space</h3>
+  <p>The Library shows what is stored and lets you delete it, one by one or all at once. In Settings, under Storage, you can limit the room for rewind footage, for recordings and for clips. When a limit is reached, the oldest are deleted.</p>
+
+  <h3>I have a new iPhone, or I installed Lineup again</h3>
+  <p>Your cams and favourites come back from your iCloud. This can take a few minutes. You have to sign in to websites again. Recordings do not move to a new device, so save what you want to keep as clips first.</p>
+
+  <h2>What you need</h2>
+  <p>An iPhone or iPad with iOS or iPadOS 17.4 or later, a Mac with an Apple chip, or an Apple TV with tvOS 17 or later.</p>
+</main>
+<footer><a href="privacy.html">Lineup privacy policy</a></footer>
+</body>
+</html>
