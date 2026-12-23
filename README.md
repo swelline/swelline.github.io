@@ -1,3 +1,3 @@
-# Lineup
+# Swelline
 
-Help page and privacy policy of the Lineup app.
+Help page and privacy policy of the Swelline app.
